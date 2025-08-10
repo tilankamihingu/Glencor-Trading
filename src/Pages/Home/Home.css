@@ -34,5 +34,99 @@
 .image-wrapper.is-home-hero{
     width: 100%;
     max-width: 55rem;
-    height: auto;
+    /* height: auto; */
+}
+
+/*-----------about us--------*/
+
+.home-about-us-component{
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.home-about-us-grids-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.home-about-us-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.home-about-us-left{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-about-us-right{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.home-about-us-right-heading{
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #1A1A1A;
+}
+
+.home-about-us-right-desc{
+    max-width: 36rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 150%;
+    color: #808080;
+}
+
+/*----------vission and mission section------------*/
+
+.home-misson-component{
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.home-mission-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.home-mission-left{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-mission-right{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.home-mission-content-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;   
+}
+
+.home-mission-heading{
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #1A1A1A;
+}
+
+.home-mission-desc{
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 150%;
+    color: #808080;
 }

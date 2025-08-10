@@ -60,3 +60,26 @@ button.is-secondary{
   background-color: transparent;
   color: #1A443D;
 }
+
+/*--------section common styles-------------*/
+
+.section-heading-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    max-width: 43rem;
+}
+
+.section-name{
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #A1A1A1;
+}
+
+.section-heading{
+    font-size: 2rem;
+    font-weight: 700;
+    color: #18463B;
+    text-align: center;
+}
